@@ -1,0 +1,119 @@
+name: Batch 05 verified motion studies
+on:
+  push:
+    paths: ['.github/workflows/batch-05.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: batch-05
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        clip: [0,1,2,3,4,5,6,7,8,9,10,11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm install && npx playwright install --with-deps chromium
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Prepare fresh combinations
+        run: |
+          python3 - <<'PY'
+          import json,pathlib
+          p=[["Idle","orbit","champagne","MAQSAD"],["Walking","dolly","gold","JUSTAJU"],["Running","low-pan","emerald",""],["Dance","crane","midnight",""],["Jump","orbit","champagne","BULANDI"],["Wave","dolly","midnight",""],["Yes","low-pan","gold","KARAM"],["No","crane","emerald",""],["Punch","orbit","midnight",""],["ThumbsUp","dolly","gold","AZM"],["Sitting","crane","champagne",""],["Standing","orbit","emerald","INTEZAR"]]
+          s=pathlib.Path('generate-batch-03.cjs').read_text()
+          a=s.index('const plan=');b=s.index(';const index=',a)
+          s=s[:a]+'const plan='+json.dumps(p)+s[b:]
+          s=s.replace('clips/batch-03','clips/batch-05')
+          pathlib.Path('generate-batch-05.cjs').write_text(s)
+          pathlib.Path('batch-05-plan.json').write_text(json.dumps(p))
+          old=[]
+          for f in pathlib.Path('clips').glob('*/manifest.json'):
+           for c in json.loads(f.read_text())['clips']:
+            old.append((c.get('animation','').lower(),c.get('camera',''),c.get('theme',''),c['file']))
+          for a,c,t,txt in p:
+           assert not any((a.lower(),c,t)==x[:3] or ('-'+a.lower()+'-'+t+'-'+c+'.mp4') in x[3] for x in old),(a,c,t)
+          assert sum(bool(x[3]) for x in p)==6
+          
+          PY
+      - name: Render and strictly validate
+        run: |
+          test ! -f clips/batch-05/manifest.json
+          python3 -m http.server 8000 >/tmp/http.log 2>&1 &
+          node generate-batch-05.cjs ${{ matrix.clip }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: batch05-clip-${{ matrix.clip }}
+          path: |
+            clips/batch-05/
+            generate-batch-05.cjs
+            batch-05-plan.json
+  collect:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: batch05-clip-*
+          path: .
+          merge-multiple: true
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Validate all clips and measure repository
+        run: |
+          python3 - <<'PY'
+          import os,json,pathlib,subprocess
+          p=pathlib.Path('clips/batch-05'); plan=json.load(open('batch-05-plan.json')); rows=[]
+          assert len(list(p.glob('*.mp4')))==12
+          for i,f in enumerate(sorted(p.glob('*.mp4'))):
+           s=json.load(open(f.with_suffix('.json')));m=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(f)]));v=m['streams'][0]
+           assert m['format']['duration']=='8.000000' and v['codec_name']=='h264' and v['width']==1080 and v['height']==1920 and v['r_frame_rate']=='30/1' and int(v['nb_frames'])==240
+           assert not any(x['codec_type']=='audio' for x in m['streams'])
+           assert 2000000<=f.stat().st_size<=5000000 and s['lumaMin']>1
+           a,c,t,txt=plan[i]
+           rows.append(dict(file=f.name,animation=a,camera=c,theme=t,text=txt,bytes=f.stat().st_size,duration=m['format']['duration'],width=1080,height=1920,fps='30/1',codec='h264',frames=240,silent=True,lumaMin=s['lumaMin'],lumaMax=s['lumaMax']))
+          size=sum(os.path.getsize(os.path.join(r,f)) for r,ds,fs in os.walk('.git') for f in fs)
+          working=sum(f.stat().st_size for f in pathlib.Path('clips').rglob('*') if f.is_file())
+          json.dump(dict(clips=rows,git_directory_bytes=size,clips_directory_bytes=working,over_500_MB=size>500000000),open(p/'manifest.json','w'),indent=2)
+          pathlib.Path('clips/batches.json').write_text(json.dumps(sorted(f.parent.name for f in pathlib.Path('clips').glob('*/manifest.json'))))
+          print('VERIFIED 12 CLIPS; git bytes',size,'clips bytes',working,'OVER 500 MB',size>500000000)
+          
+          PY
+      - name: Commit verified batch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add clips/batch-05 clips/batches.json generate-batch-05.cjs batch-05-plan.json
+          git commit -m 'Add Batch 05: twelve verified silent robot studies'
+          git pull --rebase origin main
+          git push
+  gallery:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: mkdir _site && cp index.html .nojekyll _site/ && cp -r clips _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deployment
