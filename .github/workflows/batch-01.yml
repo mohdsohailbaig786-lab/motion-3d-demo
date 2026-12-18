@@ -1,0 +1,71 @@
+name: Batch 01 Robot Motion
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/batch-01.yml']
+permissions:
+  contents: write
+concurrency:
+  group: batch-01
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        clip: [0,1,2,3,4,5,6,7,8,9,10,11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm install && npx playwright install --with-deps chromium
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Render deterministic 240-frame clip and verify
+        run: |
+          python3 -m http.server 8000 > /tmp/http.log 2>&1 &
+          node generate-batch.cjs ${{ matrix.clip }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clip-${{ matrix.clip }}
+          path: clips/batch-01/
+          retention-days: 7
+  collect:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: clip-*
+          path: clips/batch-01/
+          merge-multiple: true
+      - name: Commit all twelve verified clips
+        run: |
+          test "$(find clips/batch-01 -name '*.mp4' | wc -l)" -eq 12
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add clips/batch-01
+          git commit -m 'Add Batch 01: twelve verified silent robot motion clips' || true
+          git count-objects -v > clips/batch-01/repo-size.txt
+          du -sb .git >> clips/batch-01/repo-size.txt
+          du -sb clips >> clips/batch-01/repo-size.txt
+          python3 - <<'PY'
+          import os,json
+          p='clips/batch-01'
+          rows=[]
+          for f in sorted(os.listdir(p)):
+            if f.endswith('.mp4'):
+              s=json.load(open(p+'/'+f.replace('.mp4','.json')))
+              rows.append({'file':f,'bytes':os.path.getsize(p+'/'+f),'duration':s['duration'],'width':s['video']['width'],'height':s['video']['height'],'fps':s['video']['r_frame_rate'],'codec':s['video']['codec_name'],'lumaMin':s['lumaMin'],'lumaMax':s['lumaMax']})
+          size=sum(os.path.getsize(os.path.join(root,f)) for root,ds,fs in os.walk('.git') for f in fs)
+          json.dump({'clips':rows,'git_directory_bytes':size,'over_500_MB':size>500000000,'animations':json.load(open(p+'/animations.json'))},open(p+'/manifest.json','w'),indent=2)
+          PY
+          git add clips/batch-01
+          git commit -m 'Record batch validation and repository size' || true
+          git push
