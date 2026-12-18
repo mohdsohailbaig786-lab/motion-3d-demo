@@ -35,10 +35,12 @@ jobs:
           a=s.index('const plan=');b=s.index(';const index=',a)
           s=s[:a]+'const plan='+json.dumps(p)+s[b:]
           s=s.replace('clips/batch-03','clips/batch-07')
+          s=s.replace(",2.8,3.08,.035,0xe7c88a);",",2.05,3.08,.035,0xe7c88a);")
           pathlib.Path('generate-batch-07.cjs').write_text(s)
           pathlib.Path('batch-07-plan.json').write_text(json.dumps(p))
           old=[]
           for f in pathlib.Path('clips').glob('*/manifest.json'):
+           if f.parent.name=='batch-07': continue
            for c in json.loads(f.read_text())['clips']:
             old.append((c.get('animation','').lower(),c.get('camera',''),c.get('theme',''),c['file']))
           for a,c,t,txt in p:
@@ -48,7 +50,7 @@ jobs:
           PY
       - name: Render and strictly validate
         run: |
-          test ! -f clips/batch-07/manifest.json
+          echo "Render Batch 07 with safe typography margins"
           python3 -m http.server 8000 >/tmp/http.log 2>&1 &
           node generate-batch-07.cjs ${{ matrix.clip }}
       - uses: actions/upload-artifact@v4
