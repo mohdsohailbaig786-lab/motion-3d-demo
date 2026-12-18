@@ -20,10 +20,11 @@ h=h.replaceAll('0x080909',themes[theme][0]).replaceAll('0xb7a783',themes[theme][
 fs.writeFileSync('batch-scene.html',h);
 let r=fs.readFileSync('render.cjs','utf8').replace('8000/render.html','8000/batch-scene.html').replace('i<450','i<240').replaceAll('225,449','120,239').replace('duration-15','duration-8').replace("'-crf','22','-maxrate','8M','-bufsize','16M'","'-b:v','2500k','-minrate','2500k','-maxrate','2500k','-bufsize','5000k','-x264-params','nal-hrd=cbr:filler=1'");
 r=r.replace("const ff=spawn", "fs.writeFileSync('out/animations.json',JSON.stringify(await page.evaluate(()=>window.availableAnimations),null,2));const ff=spawn");
-r=r.replace("Math.max(...values)<18","Math.min(...values)<=16.1");
-r=r.replace("if(v.width!==1080", "if(v.codec_name!=='h264'||v.r_frame_rate!=='30/1'||meta.streams.some(s=>s.codec_type==='audio'))throw Error('Codec/fps/audio invalid');if(v.width!==1080");
+r=r.replace("Math.max(...values)<18","values.length!==240||Math.min(...values)<=1");
+r=r.replace("if(v.width!==1080", "if(+meta.format.size<2000000||+meta.format.size>5000000)throw Error('Size outside 2-5 MB');if(v.codec_name!=='h264'||v.r_frame_rate!=='30/1'||meta.streams.some(s=>s.codec_type==='audio'))throw Error('Codec/fps/audio invalid');if(v.width!==1080");
 fs.writeFileSync('batch-render.cjs',r);
 execFileSync(process.execPath,['batch-render.cjs'],{stdio:'inherit'});
 fs.mkdirSync('clips/batch-01',{recursive:true});
 for(const [from,to] of [['fikr-e-akhirat.mp4',id+'.mp4'],['specs.json',id+'.json'],['animations.json','animations.json'],['frame-120.jpg',id+'.jpg']])fs.copyFileSync('out/'+from,'clips/batch-01/'+to);
 console.log('BATCH CLIP VERIFIED',id);
+
