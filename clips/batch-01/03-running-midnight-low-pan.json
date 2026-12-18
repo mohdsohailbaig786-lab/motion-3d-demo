@@ -1,0 +1,149 @@
+{
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "width": 1080,
+    "height": 1920,
+    "coded_width": 1080,
+    "coded_height": 1920,
+    "has_b_frames": 2,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "9:16",
+    "pix_fmt": "yuvj420p",
+    "level": 40,
+    "color_range": "pc",
+    "color_space": "bt470bg",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 1,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 122880,
+    "duration": "8.000000",
+    "bit_rate": "2519446",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "240",
+    "extradata_size": 62,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "vendor_id": "[0][0][0][0]",
+      "encoder": "Lavc62.11.100 libx264"
+    },
+    "side_data_list": [
+      {
+        "side_data_type": "ICC Profile"
+      }
+    ]
+  },
+  "duration": "8.000000",
+  "bytes": "2523544",
+  "lumaMin": 14.1392,
+  "lumaMax": 16.311,
+  "states": [
+    {
+      "t": 0,
+      "animation": "Running",
+      "camera": [
+        -1.4,
+        1.1,
+        8.9
+      ]
+    },
+    {
+      "t": 1,
+      "animation": "Running",
+      "camera": [
+        -1.2796874999999999,
+        1.1,
+        8.9
+      ]
+    },
+    {
+      "t": 2,
+      "animation": "Running",
+      "camera": [
+        -0.9624999999999999,
+        1.1,
+        8.9
+      ]
+    },
+    {
+      "t": 3,
+      "animation": "Running",
+      "camera": [
+        -0.5140625,
+        1.1,
+        8.9
+      ]
+    },
+    {
+      "t": 4,
+      "animation": "Running",
+      "camera": [
+        0,
+        1.1,
+        8.9
+      ]
+    },
+    {
+      "t": 5,
+      "animation": "Running",
+      "camera": [
+        0.5140624999999999,
+        1.1,
+        8.9
+      ]
+    },
+    {
+      "t": 6,
+      "animation": "Running",
+      "camera": [
+        0.9624999999999999,
+        1.1,
+        8.9
+      ]
+    },
+    {
+      "t": 7,
+      "animation": "Running",
+      "camera": [
+        1.2796875,
+        1.1,
+        8.9
+      ]
+    }
+  ]
+}
