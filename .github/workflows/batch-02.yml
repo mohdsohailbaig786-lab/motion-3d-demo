@@ -129,7 +129,19 @@ jobs:
           PY
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add index.html clips/batches.json .nojekyll
+          python3 - <<'PY'
+          import os,json,pathlib,datetime
+          p=pathlib.Path('clips/batch-02/manifest.json')
+          m=json.loads(p.read_text())
+          m['git_directory_bytes']=sum(os.path.getsize(os.path.join(root,f)) for root,ds,fs in os.walk('.git') for f in fs)
+          m['over_500_MB']=m['git_directory_bytes']>500000000
+          m['size_measured_at_utc']=datetime.datetime.now(datetime.timezone.utc).isoformat()
+          m['size_measurement']='Full-history checkout after Batch 02 MP4 commit; excludes this tiny manifest update'
+          p.write_text(json.dumps(m,indent=2))
+          print('REPOSITORY SIZE',m['git_directory_bytes'],'OVER 500 MB',m['over_500_MB'])
+          
+          PY
+          git add index.html clips/batches.json .nojekyll clips/batch-02/manifest.json
           git diff --cached --quiet || git commit -m 'Build bilingual manifest-driven motion gallery'
           git push
           mkdir -p _site
