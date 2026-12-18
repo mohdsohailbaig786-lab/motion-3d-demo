@@ -205,7 +205,7 @@
       "lumaMax": 24.3775
     }
   ],
-  "git_directory_bytes": 36988557,
+  "git_directory_bytes": 69357508,
   "clips_directory_bytes": 64947781,
   "over_500_MB": false,
   "animations": [
@@ -223,5 +223,7 @@
     "WalkJump",
     "Wave",
     "Yes"
-  ]
+  ],
+  "size_measured_at_utc": "2026-12-18T12:41:24.924665+00:00",
+  "size_measurement": "Full-history checkout after Batch 02 MP4 commit; excludes this tiny manifest update"
 }
