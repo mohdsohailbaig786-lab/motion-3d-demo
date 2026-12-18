@@ -10,7 +10,7 @@ let h=fs.readFileSync('render.html','utf8');
 h=h.replace('</head>','<style>header,footer,.grain,#status{display:none!important}#stage{inset:0;max-width:none}</style></head>');
 h=h.replace("const names=['Idle','Walking','Running'],labels=['IDLE / SUKOON','WALK / SAFAR','RUN / JUSTAJU']",'const names='+JSON.stringify([animation])+',labels='+JSON.stringify([animation]));
 h=h.replace('const model=gltf.scene;',"window.availableAnimations=gltf.animations.map(a=>a.name);const model=gltf.scene;");
-h=h.replace("lettering('FIKR-E-AKHIRAT',2.96,3.08,.035,0xe7c88a);lettering('3D Motion Graphics Demo',1.96,2.79,.012,0xb3a795);",text?'lettering('+JSON.stringify(text)+',2.8,3.08,.035,0xe7c88a);':'');
+h=h.replace("lettering('FIKR-E-AKHIRAT',2.96,3.08,.035,0xe7c88a);lettering('3D Motion Graphics Demo',1.96,2.79,.012,0xb3a795);",text?'lettering('+JSON.stringify(text)+',2.05,3.08,.035,0xe7c88a);':'');
 h=h.replace('const n=t<5?0:t<10?1:2','const n=0');
 const a=h.indexOf('if(t<9){'),b=h.indexOf('camera.lookAt(target);',a);
 if(a<0||b<0)throw Error('Base scene changed');

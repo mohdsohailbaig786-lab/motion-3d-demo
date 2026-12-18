@@ -31,7 +31,7 @@
     "start_time": "0.000000",
     "duration_ts": 122880,
     "duration": "8.000000",
-    "bit_rate": "2577431",
+    "bit_rate": "2573034",
     "bits_per_raw_sample": "8",
     "nb_frames": "240",
     "extradata_size": 62,
@@ -69,9 +69,9 @@
     ]
   },
   "duration": "8.000000",
-  "bytes": "2581693",
-  "lumaMin": 24.7798,
-  "lumaMax": 36.847,
+  "bytes": "2577296",
+  "lumaMin": 22.9476,
+  "lumaMax": 34.1616,
   "states": [
     {
       "t": 0,

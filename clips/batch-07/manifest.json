@@ -14,8 +14,8 @@
       "codec": "h264",
       "frames": 240,
       "silent": true,
-      "lumaMin": 24.7798,
-      "lumaMax": 36.847
+      "lumaMin": 22.9476,
+      "lumaMax": 34.1616
     },
     {
       "file": "02-walking-emerald-orbit.mp4",
@@ -74,7 +74,7 @@
       "camera": "orbit",
       "theme": "champagne",
       "text": "HIKMAT",
-      "bytes": 2458098,
+      "bytes": 2475272,
       "duration": "8.000000",
       "width": 1080,
       "height": 1920,
@@ -82,8 +82,8 @@
       "codec": "h264",
       "frames": 240,
       "silent": true,
-      "lumaMin": 32.4141,
-      "lumaMax": 37.9159
+      "lumaMin": 29.6375,
+      "lumaMax": 34.6438
     },
     {
       "file": "06-no-gold-dolly.mp4",
@@ -205,7 +205,7 @@
       "lumaMax": 26.9368
     }
   ],
-  "git_directory_bytes": 276888454,
-  "clips_directory_bytes": 263853528,
+  "git_directory_bytes": 311642626,
+  "clips_directory_bytes": 263847596,
   "over_500_MB": false
 }
