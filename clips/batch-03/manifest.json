@@ -1,0 +1,395 @@
+{
+  "clips": [
+    {
+      "file": "01-idle-midnight-low-pan.mp4",
+      "animation": "Idle",
+      "camera": "low-pan",
+      "theme": "midnight",
+      "text": "SABR",
+      "bytes": 2457029,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          0.95,
+          4.3,
+          7.35
+        ],
+        "verifiedClosedFrames": [
+          0.9666666666666667,
+          4.3,
+          7.366666666666666
+        ]
+      },
+      "lumaMin": 23.5182,
+      "lumaMax": 24.284
+    },
+    {
+      "file": "02-walking-gold-crane.mp4",
+      "animation": "Walking",
+      "camera": "crane",
+      "theme": "gold",
+      "text": "YAQEEN",
+      "bytes": 2481261,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          1.1166666666666667,
+          4.216666666666667,
+          7.0166666666666675
+        ],
+        "verifiedClosedFrames": [
+          1.1333333333333333,
+          4.233333333333333,
+          7.033333333333333
+        ]
+      },
+      "lumaMin": 25.9882,
+      "lumaMax": 29.9171
+    },
+    {
+      "file": "03-running-champagne-orbit.mp4",
+      "animation": "Running",
+      "camera": "orbit",
+      "theme": "champagne",
+      "text": "",
+      "bytes": 2525260,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          1.05,
+          3.6500000000000004,
+          7.1000000000000005
+        ],
+        "verifiedClosedFrames": [
+          1.0666666666666667,
+          3.6666666666666665,
+          7.1
+        ]
+      },
+      "lumaMin": 23.8465,
+      "lumaMax": 30.2962
+    },
+    {
+      "file": "04-dance-emerald-dolly.mp4",
+      "animation": "Dance",
+      "camera": "dolly",
+      "theme": "emerald",
+      "text": "",
+      "bytes": 2648262,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          1.0166666666666666,
+          3.3666666666666667,
+          6.566666666666666
+        ],
+        "verifiedClosedFrames": [
+          1.0333333333333334,
+          3.3666666666666667,
+          6.566666666666666
+        ]
+      },
+      "lumaMin": 17.0206,
+      "lumaMax": 26.3867
+    },
+    {
+      "file": "05-jump-emerald-low-pan.mp4",
+      "animation": "Jump",
+      "camera": "low-pan",
+      "theme": "emerald",
+      "text": "ROSHNI",
+      "bytes": 2511639,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          1.05,
+          3.7,
+          6.050000000000001
+        ],
+        "verifiedClosedFrames": [
+          1.0666666666666667,
+          3.7,
+          6.066666666666666
+        ]
+      },
+      "lumaMin": 21.0828,
+      "lumaMax": 23.2027
+    },
+    {
+      "file": "06-wave-midnight-orbit.mp4",
+      "animation": "Wave",
+      "camera": "orbit",
+      "theme": "midnight",
+      "text": "",
+      "bytes": 2479327,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          4.383333333333333,
+          7.183333333333334
+        ],
+        "verifiedClosedFrames": [
+          1.3,
+          4.4,
+          7.2
+        ]
+      },
+      "lumaMin": 20.3436,
+      "lumaMax": 23.7664
+    },
+    {
+      "file": "07-yes-gold-crane.mp4",
+      "animation": "Yes",
+      "camera": "crane",
+      "theme": "gold",
+      "text": "DUA",
+      "bytes": 2465082,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          1.0833333333333333,
+          4.133333333333333,
+          6.883333333333333
+        ],
+        "verifiedClosedFrames": [
+          1.1,
+          4.133333333333334,
+          6.9
+        ]
+      },
+      "lumaMin": 30.6566,
+      "lumaMax": 34.6876
+    },
+    {
+      "file": "08-no-emerald-orbit.mp4",
+      "animation": "No",
+      "camera": "orbit",
+      "theme": "emerald",
+      "text": "",
+      "bytes": 2495698,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          1.1166666666666667,
+          3.966666666666667,
+          6.5166666666666675
+        ],
+        "verifiedClosedFrames": [
+          1.1333333333333333,
+          3.966666666666667,
+          6.533333333333333
+        ]
+      },
+      "lumaMin": 20.6075,
+      "lumaMax": 22.6296
+    },
+    {
+      "file": "09-punch-midnight-dolly.mp4",
+      "animation": "Punch",
+      "camera": "dolly",
+      "theme": "midnight",
+      "text": "",
+      "bytes": 2711154,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          1.0833333333333333,
+          3.8833333333333337,
+          6.383333333333334
+        ],
+        "verifiedClosedFrames": [
+          1.1,
+          3.9,
+          6.4
+        ]
+      },
+      "lumaMin": 16.0936,
+      "lumaMax": 24.7658
+    },
+    {
+      "file": "10-thumbsup-gold-crane.mp4",
+      "animation": "ThumbsUp",
+      "camera": "crane",
+      "theme": "gold",
+      "text": "HIMMAT",
+      "bytes": 2486676,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333
+        ],
+        "verifiedClosedFrames": [
+          1.3,
+          4,
+          6.4
+        ]
+      },
+      "lumaMin": 26.4673,
+      "lumaMax": 30.971
+    },
+    {
+      "file": "11-sitting-gold-orbit.mp4",
+      "animation": "Sitting",
+      "camera": "orbit",
+      "theme": "gold",
+      "text": "",
+      "bytes": 2512226,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          1.0833333333333333,
+          4.033333333333333,
+          6.683333333333334
+        ],
+        "verifiedClosedFrames": [
+          1.1,
+          4.033333333333333,
+          6.7
+        ]
+      },
+      "lumaMin": 23.8886,
+      "lumaMax": 27.4766
+    },
+    {
+      "file": "12-standing-midnight-dolly.mp4",
+      "animation": "Standing",
+      "camera": "dolly",
+      "theme": "midnight",
+      "text": "SUKOON",
+      "bytes": 2618111,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "frames": 240,
+      "silent": true,
+      "blink": {
+        "method": "eye-only eyelid squash morph",
+        "eyeVertices": 516,
+        "peaks": [
+          0.95,
+          4.25,
+          7.25
+        ],
+        "verifiedClosedFrames": [
+          0.9666666666666667,
+          4.266666666666667,
+          7.266666666666667
+        ]
+      },
+      "lumaMin": 20.507,
+      "lumaMax": 30.8533
+    }
+  ],
+  "git_directory_bytes": 137305688,
+  "clips_directory_bytes": 113290197,
+  "over_500_MB": false,
+  "animations": [
+    "Dance",
+    "Death",
+    "Idle",
+    "Jump",
+    "No",
+    "Punch",
+    "Running",
+    "Sitting",
+    "Standing",
+    "ThumbsUp",
+    "Walking",
+    "WalkJump",
+    "Wave",
+    "Yes"
+  ]
+}
