@@ -1,0 +1,6797 @@
+{
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "width": 1080,
+    "height": 1920,
+    "coded_width": 1080,
+    "coded_height": 1920,
+    "has_b_frames": 2,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "9:16",
+    "pix_fmt": "yuvj420p",
+    "level": 40,
+    "color_range": "pc",
+    "color_space": "bt470bg",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 1,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 122880,
+    "duration": "8.000000",
+    "bit_rate": "2508121",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "240",
+    "extradata_size": 62,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "vendor_id": "[0][0][0][0]",
+      "encoder": "Lavc62.11.100 libx264"
+    },
+    "side_data_list": [
+      {
+        "side_data_type": "ICC Profile"
+      }
+    ]
+  },
+  "duration": "8.000000",
+  "bytes": "2512383",
+  "lumaMin": 26.9687,
+  "lumaMax": 31.1726,
+  "states": [
+    {
+      "t": 0,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.7407035933565798,
+        2.7,
+        7.7438450802330205
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.03333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.740341604844877,
+        2.7,
+        7.744019930182672
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.06666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.739259623891716,
+        2.7,
+        7.744542430972483
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.1,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.7374635559057134,
+        2.7,
+        7.745409360923192
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.13333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.7349592132919542,
+        2.7,
+        7.746617305317563
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.16666666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.7317523183558254,
+        2.7,
+        7.748162661847383
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.2,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.727848506263695,
+        2.7,
+        7.750041645975041
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.23333333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.7232533280553617,
+        2.7,
+        7.752250296212362
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.26666666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.717972253703355,
+        2.7,
+        7.754784479319332
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.3,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.7120106752142776,
+        2.7,
+        7.7576398954253625
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.3333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.705373909767546,
+        2.7,
+        7.760812083075711
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.36666666666666664,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.6980672028869774,
+        2.7,
+        7.764296424205588
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.4,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.6900957316408225,
+        2.7,
+        7.768088149044537
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.43333333333333335,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.681464607865951,
+        2.7,
+        7.772182340953562
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.4666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.6721788814120266,
+        2.7,
+        7.776573941197467
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.5,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.662243543401603,
+        2.7,
+        7.78125775365482
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.5333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.6516635295022124,
+        2.7,
+        7.7862284494679095
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.5666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.6404437232065985,
+        2.7,
+        7.791480571635
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.6,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.628588959117378,
+        2.7,
+        7.797008539547168
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.6333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.616104026232501,
+        2.7,
+        7.802806653471883
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.6666666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.6029936712279826,
+        2.7,
+        7.8088690989855305
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.7,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.5892626017344944,
+        2.7,
+        7.815189951356916
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.7333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.5749154896044764,
+        2.7,
+        7.821763179883804
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.7666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.5599569741665436,
+        2.7,
+        7.828582652184429
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.8,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.544391665464044,
+        2.7,
+        7.835642138445898
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.8333333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.5282241474747114,
+        2.7,
+        7.842935315631281
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.8666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.511458981308461,
+        2.7,
+        7.850455771647156
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.9,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.4941007083804445,
+        2.7,
+        7.85819700947331
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.9333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.47615385355657,
+        2.7,
+        7.866152451256192
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 0.9666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.4576229282687856,
+        2.7,
+        7.874315442367672
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.4385124335974924,
+        2.7,
+        7.88267925543057
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.0333333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.4188268633185426,
+        2.7,
+        7.891237094312366
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.0666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.3985707069123534,
+        2.7,
+        7.899982098088404
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.1,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.377748452532744,
+        2.7,
+        7.90890734497583
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.1333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.3563645899331838,
+        2.7,
+        7.918005856239477
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.1666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.334423613348204,
+        2.7,
+        7.927270600070739
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.2,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.31193002432782,
+        2.7,
+        7.936694495440525
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.2333333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.288888334522852,
+        2.7,
+        7.946270415927178
+      ],
+      "blink": 0.18825509907063656,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.2666666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.2653030684191493,
+        2.7,
+        7.955991193520295
+      ],
+      "blink": 0.8665259359149142,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.3,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.241178766018737,
+        2.7,
+        7.965849622401194
+      ],
+      "blink": 0.9599897218294114,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.3333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.216519985466039,
+        2.7,
+        7.975838462700805
+      ],
+      "blink": 0.6773024435212672,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.3666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.1913313056173456,
+        2.7,
+        7.985950444235595
+      ],
+      "blink": 0.2856537192984713,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.4,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.1656173285517966,
+        2.7,
+        7.9961782702221305
+      ],
+      "blink": 0.025731779026427166,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.4333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.1393826820222106,
+        2.7,
+        8.006514620970789
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.4666666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.1126320218441568,
+        2.7,
+        8.016952157559029
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.5,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.0853700342217314,
+        2.7,
+        8.027483525484595
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.5333333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.057601438008583,
+        2.7,
+        8.038101358298976
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.5666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.0293309869027785,
+        2.7,
+        8.04879828122128
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.6,
+      "animation": "ThumbsUp",
+      "camera": [
+        -3.0005634715741842,
+        2.7,
+        8.059566914732743
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.6333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.971303721723093,
+        2.7,
+        8.070399878151918
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.6666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.941556608068902,
+        2.7,
+        8.081289793190574
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.7,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.911327044267707,
+        2.7,
+        8.09222928749028
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.7333333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.8806199887577444,
+        2.7,
+        8.103210998139522
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.7666666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.849440446531688,
+        2.7,
+        8.114227575171236
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.8,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.81779347083486,
+        2.7,
+        8.125271685040472
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.8333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.7856841647884854,
+        2.7,
+        8.136336014081932
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.8666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.7531176829371944,
+        2.7,
+        8.147413271947025
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.9,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.7200992327200293,
+        2.7,
+        8.158496195020005
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.9333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.6866340758642835,
+        2.7,
+        8.169577549812773
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 1.9666666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.6527275297015693,
+        2.7,
+        8.180650136337784
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.618384968405571,
+        2.7,
+        8.191706791458527
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.033333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.5836118241510055,
+        2.7,
+        8.202740392216928
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.066666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.548413588193383,
+        2.7,
+        8.213743859137033
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.1,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.5127958118692186,
+        2.7,
+        8.224710159504255
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.1333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.476764107516421,
+        2.7,
+        8.235632310619408
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.1666666666666665,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.440324149314627,
+        2.7,
+        8.246503383026763
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.2,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.4034816740453544,
+        2.7,
+        8.257316503715243
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.2333333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.366242481771869,
+        2.7,
+        8.26806485929193
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.2666666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.3286124364387453,
+        2.7,
+        8.278741699126915
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.3,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.2905974663911843,
+        2.7,
+        8.289340338468573
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.3333333333333335,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.2522035648141645,
+        2.7,
+        8.299854161528284
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.3666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.213436790091632,
+        2.7,
+        8.310276624533557
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.4,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.174303266085935,
+        2.7,
+        8.320601258748555
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.433333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.1348091823378317,
+        2.7,
+        8.330821673460912
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.466666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.0949607941874095,
+        2.7,
+        8.34093155893379
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.5,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.0547644228163597,
+        2.7,
+        8.350924689322024
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.533333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -2.0142264552120883,
+        2.7,
+        8.360794925551263
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.566666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.9733533440542204,
+        2.7,
+        8.370536218158907
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.6,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.932151607524109,
+        2.7,
+        8.380142610095724
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.6333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.8906278290380234,
+        2.7,
+        8.389608239486929
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.6666666666666665,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.8487886569047562,
+        2.7,
+        8.39892734235154
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.7,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.8066408039084496,
+        2.7,
+        8.40809425527884
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.7333333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.7641910468174906,
+        2.7,
+        8.417103418060693
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.7666666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.7214462258203955,
+        2.7,
+        8.42594937627854
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.8,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.6784132438896688,
+        2.7,
+        8.434626783843832
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.8333333333333335,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.6350990660746514,
+        2.7,
+        8.443130405490715
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.8666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.591510718724472,
+        2.7,
+        8.451455119219714
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.9,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.547655288642227,
+        2.7,
+        8.459595918691255
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.933333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.503539922171611,
+        2.7,
+        8.467547915567776
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 2.966666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.4591718242172473,
+        2.7,
+        8.475306341803256
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.4145582572000333,
+        2.7,
+        8.482866551878981
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.033333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.3697065399488606,
+        2.7,
+        8.490224024984341
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.066666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.3246240465301387,
+        2.7,
+        8.497374367141543
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.1,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.2793182050165814,
+        2.7,
+        8.504313313273045
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.1333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.233796496196774,
+        2.7,
+        8.511036729210641
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.1666666666666665,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.1880664522270918,
+        2.7,
+        8.517540613645028
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.2,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.1421356552275828,
+        2.7,
+        8.52382110001482
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.2333333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.0960117358234776,
+        2.7,
+        8.529874458333909
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.2666666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.0497023716340144,
+        2.7,
+        8.535697096956167
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.3,
+      "animation": "ThumbsUp",
+      "camera": [
+        -1.003215285710366,
+        2.7,
+        8.541285564276437
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.3333333333333335,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.9565582449244046,
+        2.7,
+        8.546636550366882
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.3666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.9097390583101967,
+        2.7,
+        8.551746888547676
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.4,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.8627655753600457,
+        2.7,
+        8.556613556891163
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.433333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.8156456842770228,
+        2.7,
+        8.561233679658573
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.466666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.7683873101859254,
+        2.7,
+        8.565604528668436
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.5,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.7209984133046348,
+        2.7,
+        8.56972352459589
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.533333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.6734869870778876,
+        2.7,
+        8.573588238202062
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.566666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.6258610562755145,
+        2.7,
+        8.577196391492834
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.6,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.5781286750572117,
+        2.7,
+        8.580545858806222
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.6333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.5302979250059453,
+        2.7,
+        8.583634667827749
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.6666666666666665,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.4823769131321238,
+        2.7,
+        8.586461000533172
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.7,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.4343737698506902,
+        2.7,
+        8.589023194057965
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.7333333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.38629664693330634,
+        2.7,
+        8.591319741493042
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.7666666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.338153715437824,
+        2.7,
+        8.593349292606208
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.8,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.2899531636172706,
+        2.7,
+        8.595110654488883
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.8333333333333335,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.2417031948105657,
+        2.7,
+        8.596602792127735
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.8666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.193412025317237,
+        2.7,
+        8.597824828900777
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.9,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.14508788225837127,
+        2.7,
+        8.598776046997722
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.933333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.09673900142610525,
+        2.7,
+        8.599455887764242
+      ],
+      "blink": 0.18825509907062857,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 3.966666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        -0.04837362512391274,
+        2.7,
+        8.59986395196996
+      ],
+      "blink": 0.8665259359149142,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4,
+      "animation": "ThumbsUp",
+      "camera": [
+        0,
+        2.7,
+        8.6
+      ],
+      "blink": 0.9599897218294124,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.033333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.04837362512391274,
+        2.7,
+        8.59986395196996
+      ],
+      "blink": 0.6773024435212699,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.066666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.09673900142610478,
+        2.7,
+        8.599455887764242
+      ],
+      "blink": 0.28565371929847627,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.1,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.14508788225837127,
+        2.7,
+        8.598776046997722
+      ],
+      "blink": 0.02573177902642885,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.133333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.19341202531723747,
+        2.7,
+        8.597824828900777
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.166666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.24170319481056618,
+        2.7,
+        8.596602792127735
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.2,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.2899531636172706,
+        2.7,
+        8.595110654488883
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.233333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.338153715437824,
+        2.7,
+        8.593349292606208
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.266666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.38629664693330634,
+        2.7,
+        8.591319741493042
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.3,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.4343737698506902,
+        2.7,
+        8.589023194057965
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.48237691313212283,
+        2.7,
+        8.586461000533172
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.366666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.5302979250059444,
+        2.7,
+        8.583634667827749
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.4,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.5781286750572135,
+        2.7,
+        8.580545858806222
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.433333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.6258610562755159,
+        2.7,
+        8.577196391492834
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.466666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.673486987077888,
+        2.7,
+        8.573588238202062
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.5,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.7209984133046348,
+        2.7,
+        8.56972352459589
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.533333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.7683873101859254,
+        2.7,
+        8.565604528668436
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.566666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.8156456842770223,
+        2.7,
+        8.561233679658573
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.6,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.8627655753600443,
+        2.7,
+        8.556613556891163
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.633333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.9097390583101977,
+        2.7,
+        8.551746888547676
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        0.956558244924405,
+        2.7,
+        8.546636550366882
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.7,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.0032152857103664,
+        2.7,
+        8.541285564276437
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.733333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.049702371634015,
+        2.7,
+        8.535697096956167
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.766666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.096011735823477,
+        2.7,
+        8.529874458333909
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.8,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.1421356552275836,
+        2.7,
+        8.52382110001482
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.833333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.188066452227091,
+        2.7,
+        8.517540613645028
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.866666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.2337964961967733,
+        2.7,
+        8.511036729210641
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.9,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.2793182050165828,
+        2.7,
+        8.504313313273045
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.933333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.3246240465301398,
+        2.7,
+        8.497374367141543
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 4.966666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.3697065399488604,
+        2.7,
+        8.490224024984341
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.4145582572000333,
+        2.7,
+        8.482866551878981
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.033333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.4591718242172478,
+        2.7,
+        8.475306341803256
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.066666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.503539922171611,
+        2.7,
+        8.467547915567776
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.1,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.5476552886422266,
+        2.7,
+        8.459595918691255
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.133333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.5915107187244735,
+        2.7,
+        8.451455119219714
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.166666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.6350990660746518,
+        2.7,
+        8.443130405490715
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.2,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.6784132438896684,
+        2.7,
+        8.434626783843832
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.233333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.7214462258203949,
+        2.7,
+        8.42594937627854
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.266666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.7641910468174893,
+        2.7,
+        8.417103418060693
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.3,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.8066408039084498,
+        2.7,
+        8.40809425527884
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.8487886569047558,
+        2.7,
+        8.39892734235154
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.366666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.8906278290380223,
+        2.7,
+        8.389608239486929
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.4,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.93215160752411,
+        2.7,
+        8.380142610095724
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.433333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        1.9733533440542212,
+        2.7,
+        8.370536218158907
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.466666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.0142264552120888,
+        2.7,
+        8.360794925551263
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.5,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.0547644228163597,
+        2.7,
+        8.350924689322024
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.533333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.094960794187409,
+        2.7,
+        8.34093155893379
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.566666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.134809182337832,
+        2.7,
+        8.330821673460912
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.6,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.174303266085934,
+        2.7,
+        8.320601258748555
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.633333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.2134367900916323,
+        2.7,
+        8.310276624533557
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.2522035648141654,
+        2.7,
+        8.299854161528284
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.7,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.2905974663911848,
+        2.7,
+        8.289340338468573
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.733333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.3286124364387453,
+        2.7,
+        8.278741699126915
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.766666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.3662424817718684,
+        2.7,
+        8.26806485929193
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.8,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.4034816740453544,
+        2.7,
+        8.257316503715243
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.833333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.440324149314626,
+        2.7,
+        8.246503383026763
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.866666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.4767641075164204,
+        2.7,
+        8.235632310619408
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.9,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.51279581186922,
+        2.7,
+        8.224710159504255
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.933333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.5484135881933834,
+        2.7,
+        8.213743859137033
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 5.966666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.583611824151005,
+        2.7,
+        8.202740392216928
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.618384968405571,
+        2.7,
+        8.191706791458527
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.033333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.652727529701569,
+        2.7,
+        8.180650136337784
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.066666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.6866340758642835,
+        2.7,
+        8.169577549812773
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.1,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.720099232720029,
+        2.7,
+        8.158496195020005
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.133333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.7531176829371944,
+        2.7,
+        8.147413271947025
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.166666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.7856841647884854,
+        2.7,
+        8.136336014081932
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.2,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.817793470834861,
+        2.7,
+        8.12527168504047
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.233333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.8494404465316885,
+        2.7,
+        8.114227575171236
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.266666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.8806199887577444,
+        2.7,
+        8.103210998139522
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.3,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.911327044267707,
+        2.7,
+        8.09222928749028
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.941556608068902,
+        2.7,
+        8.081289793190574
+      ],
+      "blink": 0.18825509907063656,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.366666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        2.971303721723093,
+        2.7,
+        8.070399878151918
+      ],
+      "blink": 0.8665259359149142,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.4,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.000563471574185,
+        2.7,
+        8.059566914732743
+      ],
+      "blink": 0.9599897218294081,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.433333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.0293309869027785,
+        2.7,
+        8.04879828122128
+      ],
+      "blink": 0.6773024435212599,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.466666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.057601438008583,
+        2.7,
+        8.038101358298976
+      ],
+      "blink": 0.28565371929846667,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.5,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.0853700342217323,
+        2.7,
+        8.027483525484595
+      ],
+      "blink": 0.025731779026425473,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.533333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.112632021844157,
+        2.7,
+        8.016952157559027
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.566666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.1393826820222097,
+        2.7,
+        8.006514620970789
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.6,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.1656173285517952,
+        2.7,
+        7.996178270222131
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.633333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.191331305617345,
+        2.7,
+        7.985950444235595
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.2165199854660402,
+        2.7,
+        7.975838462700804
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.7,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.241178766018737,
+        2.7,
+        7.965849622401194
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.733333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.2653030684191497,
+        2.7,
+        7.955991193520295
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.766666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.2888883345228526,
+        2.7,
+        7.946270415927178
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.8,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.3119300243278196,
+        2.7,
+        7.936694495440525
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.833333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.334423613348205,
+        2.7,
+        7.927270600070739
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.866666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.3563645899331833,
+        2.7,
+        7.918005856239477
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.9,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.377748452532744,
+        2.7,
+        7.90890734497583
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.933333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.398570706912354,
+        2.7,
+        7.899982098088404
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 6.966666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.418826863318543,
+        2.7,
+        7.891237094312366
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.4385124335974924,
+        2.7,
+        7.88267925543057
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.033333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.4576229282687856,
+        2.7,
+        7.874315442367672
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.066666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.47615385355657,
+        2.7,
+        7.866152451256192
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.1,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.494100708380445,
+        2.7,
+        7.85819700947331
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.133333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.5114589813084605,
+        2.7,
+        7.850455771647156
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.166666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.528224147474712,
+        2.7,
+        7.842935315631281
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.2,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.544391665464044,
+        2.7,
+        7.835642138445898
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.233333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.5599569741665444,
+        2.7,
+        7.828582652184428
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.266666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.5749154896044764,
+        2.7,
+        7.821763179883804
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.3,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.5892626017344935,
+        2.7,
+        7.815189951356916
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.333333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.6029936712279826,
+        2.7,
+        7.8088690989855305
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.366666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.6161040262325015,
+        2.7,
+        7.802806653471883
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.4,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.628588959117379,
+        2.7,
+        7.797008539547168
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.433333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.640443723206598,
+        2.7,
+        7.791480571635001
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.466666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.651663529502213,
+        2.7,
+        7.786228449467909
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.5,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.662243543401603,
+        2.7,
+        7.78125775365482
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.533333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.672178881412026,
+        2.7,
+        7.7765739411974675
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.566666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.681464607865951,
+        2.7,
+        7.772182340953562
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.6,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.6900957316408225,
+        2.7,
+        7.768088149044537
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.633333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.6980672028869774,
+        2.7,
+        7.764296424205588
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.666666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.7053739097675464,
+        2.7,
+        7.760812083075711
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.7,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.7120106752142776,
+        2.7,
+        7.7576398954253625
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.733333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.717972253703355,
+        2.7,
+        7.754784479319332
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.766666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.7232533280553612,
+        2.7,
+        7.752250296212362
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.8,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.727848506263695,
+        2.7,
+        7.750041645975041
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.833333333333333,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.7317523183558254,
+        2.7,
+        7.748162661847383
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.866666666666666,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.7349592132919542,
+        2.7,
+        7.746617305317563
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.9,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.7374635559057134,
+        2.7,
+        7.745409360923192
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.933333333333334,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.739259623891716,
+        2.7,
+        7.744542430972483
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    },
+    {
+      "t": 7.966666666666667,
+      "animation": "ThumbsUp",
+      "camera": [
+        3.7403416048448763,
+        2.7,
+        7.744019930182673
+      ],
+      "blink": 0,
+      "blinkInfo": {
+        "method": "eye-only eyelid squash morph",
+        "sourceMorphs": [
+          "Angry",
+          "Surprised",
+          "Sad"
+        ],
+        "eyeVertices": 516,
+        "peaks": [
+          1.2833333333333332,
+          3.9833333333333334,
+          6.383333333333333,
+          9.633333333333333,
+          12.583333333333332,
+          15.233333333333333,
+          17.583333333333332
+        ]
+      }
+    }
+  ]
+}
