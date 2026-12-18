@@ -25,6 +25,6 @@ r=r.replace("if(v.width!==1080", "if(+meta.format.size<2000000||+meta.format.siz
 r=r.replace("Math.abs(+meta.format.duration-8)>.1","Math.abs(+meta.format.duration-8)>.000001||+v.nb_frames!==240");fs.writeFileSync('batch-render.cjs',r);
 execFileSync(process.execPath,['batch-render.cjs'],{stdio:'inherit'});
 fs.mkdirSync('clips/batch-02',{recursive:true});
-for(const [from,to] of [['fikr-e-akhirat.mp4',id+'.mp4'],['specs.json',id+'.json'],['animations.json','animations.json'],['frame-120.jpg',id+'.jpg']])fs.copyFileSync('out/'+from,'clips/batch-02/'+to);
+for(const [from,to] of [['blink-open.jpg',id+'-blink-open.jpg'],['blink-closed.jpg',id+'-blink-closed.jpg'],['fikr-e-akhirat.mp4',id+'.mp4'],['specs.json',id+'.json'],['animations.json','animations.json'],['frame-120.jpg',id+'.jpg']])fs.copyFileSync('out/'+from,'clips/batch-02/'+to);
 console.log('BATCH CLIP VERIFIED',id);
 
