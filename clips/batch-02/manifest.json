@@ -373,7 +373,7 @@
       }
     }
   ],
-  "git_directory_bytes": 136933274,
+  "git_directory_bytes": 137298609,
   "clips_directory_bytes": 64947781,
   "over_500_MB": false,
   "animations": [
@@ -392,7 +392,7 @@
     "Wave",
     "Yes"
   ],
-  "size_measured_at_utc": "2026-12-18T13:00:34.307515+00:00",
-  "size_measurement": "Full-history checkout after Batch 02 MP4 commit; excludes this tiny manifest update",
+  "size_measured_at_utc": "2026-12-18T13:11:09.111970+00:00",
+  "size_measurement": "Full-history checkout after blink media and decoded-frame evidence commits; excludes this small manifest update",
   "blink_backfill": true
 }
