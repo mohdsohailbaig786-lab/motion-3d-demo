@@ -1,0 +1,212 @@
+{
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "width": 1080,
+    "height": 1920,
+    "coded_width": 1080,
+    "coded_height": 1920,
+    "has_b_frames": 2,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "9:16",
+    "pix_fmt": "yuvj420p",
+    "level": 40,
+    "color_range": "pc",
+    "color_space": "bt470bg",
+    "chroma_location": "left",
+    "field_order": "progressive",
+    "refs": 1,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "time_base": "1/15360",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 230400,
+    "duration": "15.000000",
+    "bit_rate": "2331816",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "450",
+    "extradata_size": 51,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "vendor_id": "[0][0][0][0]",
+      "encoder": "Lavc62.11.100 libx264"
+    },
+    "side_data_list": [
+      {
+        "side_data_type": "ICC Profile"
+      }
+    ]
+  },
+  "duration": "15.000000",
+  "bytes": "4378947",
+  "lumaMin": 14.3788,
+  "lumaMax": 18.5664,
+  "states": [
+    {
+      "t": 0,
+      "animation": "Idle",
+      "camera": [
+        -3.3973188546540722,
+        2.8,
+        10.251742515290362
+      ]
+    },
+    {
+      "t": 1,
+      "animation": "Idle",
+      "camera": [
+        -3.1715147407101703,
+        2.8,
+        10.323831374516834
+      ]
+    },
+    {
+      "t": 2,
+      "animation": "Idle",
+      "camera": [
+        -2.559129101121546,
+        2.8,
+        10.492419084452967
+      ]
+    },
+    {
+      "t": 3,
+      "animation": "Idle",
+      "camera": [
+        -1.6574242437257436,
+        2.8,
+        10.672063759006978
+      ]
+    },
+    {
+      "t": 4,
+      "animation": "Idle",
+      "camera": [
+        -0.5733599583432303,
+        2.8,
+        10.784769740618882
+      ]
+    },
+    {
+      "t": 5,
+      "animation": "Walking",
+      "camera": [
+        0.573359958343231,
+        2.8,
+        10.784769740618882
+      ]
+    },
+    {
+      "t": 6,
+      "animation": "Walking",
+      "camera": [
+        1.657424243725743,
+        2.8,
+        10.672063759006978
+      ]
+    },
+    {
+      "t": 7,
+      "animation": "Walking",
+      "camera": [
+        2.5591291011215453,
+        2.8,
+        10.492419084452967
+      ]
+    },
+    {
+      "t": 8,
+      "animation": "Walking",
+      "camera": [
+        3.1715147407101703,
+        2.8,
+        10.323831374516834
+      ]
+    },
+    {
+      "t": 9,
+      "animation": "Walking",
+      "camera": [
+        3.3973188546540722,
+        2.8,
+        10.251742515290362
+      ]
+    },
+    {
+      "t": 10,
+      "animation": "Running",
+      "camera": [
+        3.1003940237371292,
+        2.822222222222222,
+        10.155810771459647
+      ]
+    },
+    {
+      "t": 11,
+      "animation": "Running",
+      "camera": [
+        2.386937887522215,
+        2.8777777777777778,
+        9.880586406716443
+      ]
+    },
+    {
+      "t": 12,
+      "animation": "Running",
+      "camera": [
+        1.5254718283314055,
+        2.9499999999999997,
+        9.452701238321628
+      ]
+    },
+    {
+      "t": 13,
+      "animation": "Running",
+      "camera": [
+        0.7445827570549431,
+        3.022222222222222,
+        8.95428106159103
+      ]
+    },
+    {
+      "t": 14,
+      "animation": "Running",
+      "camera": [
+        0.202208772258189,
+        3.0777777777777775,
+        8.529084820851724
+      ]
+    }
+  ]
+}
