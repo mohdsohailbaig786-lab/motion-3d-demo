@@ -1,0 +1,108 @@
+name: Preserve verified Batch 02 and publish gallery
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/recover-batch-02.yml']
+permissions:
+  actions: read
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: batch-02-gallery
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 50294921950
+          pattern: batch02-clip-*
+          path: .
+          merge-multiple: true
+      - name: Validate manifest and measure repository
+        run: |
+          python3 - <<'PY'
+          import os,json,pathlib,subprocess
+          p=pathlib.Path('clips/batch-02')
+          plan=json.load(open('batch-02-plan.json'))
+          rows=[]
+          assert len(list(p.glob('*.mp4')))==12
+          for i,f in enumerate(sorted(p.glob('*.mp4'))):
+           s=json.load(open(f.with_suffix('.json')))
+           v=s['video']
+           assert s['duration']=='8.000000' and v['codec_name']=='h264' and v['width']==1080 and v['height']==1920 and v['r_frame_rate']=='30/1' and int(v['nb_frames'])==240
+           assert 2000000<=f.stat().st_size<=5000000 and s['lumaMin']>1
+           a,c,t,txt=plan[i]
+           rows.append(dict(file=f.name,animation=a,camera=c,theme=t,text=txt,bytes=f.stat().st_size,duration=s['duration'],width=v['width'],height=v['height'],fps=v['r_frame_rate'],codec=v['codec_name'],frames=int(v['nb_frames']),silent=True,lumaMin=s['lumaMin'],lumaMax=s['lumaMax']))
+          size=sum(os.path.getsize(os.path.join(root,f)) for root,ds,fs in os.walk('.git') for f in fs)
+          working=sum(f.stat().st_size for f in pathlib.Path('clips').rglob('*') if f.is_file())
+          json.dump(dict(clips=rows,git_directory_bytes=size,clips_directory_bytes=working,over_500_MB=size>500000000,animations=json.load(open(p/'animations.json'))),open(p/'manifest.json','w'),indent=2)
+          print('VERIFIED BATCH 02',len(rows),'git bytes',size,'clips bytes',working,'OVER 500 MB',size>500000000)
+          
+          PY
+      - name: Commit verified Batch 02 only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add clips/batch-02 generate-batch-02.cjs batch-02-plan.json
+          git commit -m 'Add Batch 02: twelve verified silent motion studies'
+          git pull --rebase origin main
+          git push
+  gallery:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Build manifest-driven mobile gallery
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,shutil
+          pathlib.Path('index.html').write_text("<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"theme-color\" content=\"#090b0b\"><title>Fikr Studio — Motion Library</title><style>*{box-sizing:border-box}body{margin:0;background:#090b0b;color:#eee8db;font:15px/1.6 system-ui,sans-serif}header,main,footer{max-width:1180px;margin:auto;padding:26px 20px}.brand{letter-spacing:4px;color:#d4b77b;font-size:12px}.hero{padding:42px 0 24px;border-bottom:1px solid #393323}h1{font:normal clamp(38px,7vw,74px)/1.1 Georgia,serif;max-width:800px;margin:18px 0}h1 em{color:#d4b77b;font-style:normal}p{color:#aaa99f;max-width:640px}.tools{display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:20px 0;position:sticky;top:0;background:#090b0bf5;z-index:2}select,button,a.download{font:inherit;color:#e4ca92;background:#191b18;border:1px solid #645635;border-radius:8px;padding:11px 14px;min-height:46px}select{max-width:100%}button{cursor:pointer}.count{color:#b4b1a7;font-size:13px}h2{font:normal 28px Georgia,serif;margin:32px 0 18px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}.card{border:1px solid #323329;background:#111412;border-radius:14px;overflow:hidden;min-width:0}.media{position:relative;background:#050606;aspect-ratio:9/13;overflow:hidden}.media video{width:100%;height:100%;object-fit:contain;display:block}.play{position:absolute;bottom:14px;left:14px;right:14px;background:#111b}.info{padding:17px}h3{font-size:18px;font-weight:500;margin:0 0 8px}.meta{font-size:12px;color:#b6b4a7;margin-bottom:16px}.download{display:inline-block;text-decoration:none;width:100%;text-align:center}.tag{font-size:10px;color:#d4b77b;letter-spacing:2px}footer{border-top:1px solid #323329;margin-top:40px;font-size:12px;color:#999d91}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #e4ca92;outline-offset:3px}.error{color:#f5ba95}@media(max-width:420px){header,main,footer{padding:20px 16px}.hero{padding-top:22px}.grid{gap:18px}.media{aspect-ratio:9/12}}</style></head><body><header><div class=\"brand\">◇ FIKR STUDIO / MOTION LIBRARY</div><div class=\"hero\"><div class=\"tag\">HAR FRAME, EK NAYI SOCH</div><h1>Harkat mein <em>khubsurati.</em><br>Motion, thoughtfully made.</h1><p>Khamosh motion studies — gold-lit robots, cinematic cameras, aur saaf typography. Pasand karein, tap karein, download karein.</p><div class=\"tag\">8 SECONDS · 1080 × 1920 · 30 FPS · SILENT</div></div></header><main><div class=\"tools\"><label for=\"animation\">Animation chunein / Filter</label><select id=\"animation\"><option value=\"all\">Sab / All animations</option></select><span id=\"count\" class=\"count\" aria-live=\"polite\">Library load ho rahi hai…</span></div><div id=\"library\"></div><p id=\"error\" class=\"error\" role=\"status\"></p></main><footer>FIKR STUDIO · Silent by design. No music.<br>Agla batch sirf GO par — building towards 100+ motion studies.</footer><script>const library=document.querySelector('#library'),filter=document.querySelector('#animation'),count=document.querySelector('#count');let batches=[];const names={idle:'Idle',walking:'Walking',running:'Running',dance:'Dance',jump:'Jump',wave:'Wave',yes:'Yes',no:'No',punch:'Punch',thumbsup:'ThumbsUp',sitting:'Sitting',standing:'Standing',death:'Death',walkjump:'WalkJump'};async function json(url){const r=await fetch(url);if(!r.ok)throw Error('Library unavailable ('+r.status+')');return r.json()}function render(){library.replaceChildren();let n=0;for(const b of batches){const rows=b.clips.filter(c=>filter.value==='all'||c.animation===filter.value);if(!rows.length)continue;const section=document.createElement('section'),title=document.createElement('h2');title.textContent=b.name.replace('batch-','Batch ')+' / '+rows.length+' studies';section.append(title);const grid=document.createElement('div');grid.className='grid';for(const c of rows){n++;const card=document.createElement('article');card.className='card';const media=document.createElement('div');media.className='media';const v=document.createElement('video');v.preload='none';v.playsInline=true;v.muted=true;v.loop=true;v.setAttribute('aria-label',c.animation+' — silent video preview');v.poster=c.url.replace(/[.]mp4$/,'.jpg');v.setAttribute('loading','lazy');const play=document.createElement('button');play.className='play';play.textContent='▶ Tap karein / Play';play.onclick=async()=>{document.querySelectorAll('video').forEach(x=>{if(x!==v)x.pause()});if(!v.src)v.src=c.url;v.controls=true;try{await v.play();play.hidden=true}catch(e){play.textContent='Dobara tap / Retry'}};media.append(v,play);const info=document.createElement('div');info.className='info';const h=document.createElement('h3');h.textContent=c.file.slice(0,2)+' · '+c.animation+' · '+c.theme;const meta=document.createElement('div');meta.className='meta';meta.textContent=c.camera+' camera · '+(c.text?'Typography':'Clean motion')+' · '+(c.bytes/1000000).toFixed(2)+' MB';const a=document.createElement('a');a.href=c.url;a.download=c.file;a.className='download';a.textContent='↓ Download MP4';a.setAttribute('aria-label','Download '+c.file);info.append(h,meta,a);card.append(media,info);grid.append(card)}section.append(grid);library.append(section)}count.textContent=n+' clips / '+batches.length+' batches'}filter.onchange=()=>{document.querySelectorAll('video').forEach(v=>v.pause());render()};(async()=>{const index=await json('clips/batches.json');batches=await Promise.all(index.map(async name=>{const m=await json('clips/'+name+'/manifest.json');return {name,clips:m.clips.map(c=>{const m=c.file.match(/^[0-9]+-([^-]+)-(gold|emerald|midnight|champagne)-(.+).mp4$/);return {...c,text:c.text??(name==='batch-01'&&['01','06','11'].includes(c.file.slice(0,2))?'FIKR-E-AKHIRAT':''),animation:c.animation||names[m?.[1]]||m?.[1]||'Motion',theme:c.theme||m?.[2]||'',camera:c.camera||m?.[3]||'',url:'clips/'+name+'/'+c.file}})}}));const options=[...new Set(batches.flatMap(b=>b.clips.map(c=>c.animation)))].sort();for(const name of options){const o=document.createElement('option');o.value=name;o.textContent=name;filter.append(o)}render()})().catch(e=>{count.textContent='Load nahi ho saka';document.querySelector('#error').textContent=e.message+' — reload karein.'});</script></body></html>",encoding='utf8')
+          folders=sorted(p.parent.name for p in pathlib.Path('clips').glob('*/manifest.json'))
+          pathlib.Path('clips/batches.json').write_text(json.dumps(folders))
+          pathlib.Path('.nojekyll').touch()
+          print('Gallery batches',folders)
+          
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 - <<'PY'
+          import os,json,pathlib,datetime
+          p=pathlib.Path('clips/batch-02/manifest.json')
+          m=json.loads(p.read_text())
+          m['git_directory_bytes']=sum(os.path.getsize(os.path.join(root,f)) for root,ds,fs in os.walk('.git') for f in fs)
+          m['over_500_MB']=m['git_directory_bytes']>500000000
+          m['size_measured_at_utc']=datetime.datetime.now(datetime.timezone.utc).isoformat()
+          m['size_measurement']='Full-history checkout after Batch 02 MP4 commit; excludes this tiny manifest update'
+          p.write_text(json.dumps(m,indent=2))
+          print('REPOSITORY SIZE',m['git_directory_bytes'],'OVER 500 MB',m['over_500_MB'])
+          
+          PY
+          git add index.html clips/batches.json .nojekyll clips/batch-02/manifest.json
+          git diff --cached --quiet || git commit -m 'Build bilingual manifest-driven motion gallery'
+          git pull --rebase origin main
+          git push
+          mkdir -p _site
+          cp index.html .nojekyll _site/
+          cp -r clips _site/
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deployment
