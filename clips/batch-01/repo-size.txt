@@ -1,0 +1,10 @@
+count: 83
+size: 36340
+in-pack: 0
+packs: 0
+size-pack: 0
+prune-packable: 0
+garbage: 0
+size-garbage: 0
+37006561	.git
+32348593	clips

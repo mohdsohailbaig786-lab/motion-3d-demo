@@ -1,0 +1,154 @@
+{
+  "clips": [
+    {
+      "file": "01-idle-gold-orbit.mp4",
+      "bytes": 2482031,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 27.8109,
+      "lumaMax": 30.4263
+    },
+    {
+      "file": "02-walking-emerald-dolly.mp4",
+      "bytes": 2696684,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 16.657,
+      "lumaMax": 24.5442
+    },
+    {
+      "file": "03-running-midnight-low-pan.mp4",
+      "bytes": 2523544,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 14.1392,
+      "lumaMax": 16.311
+    },
+    {
+      "file": "04-dance-champagne-crane.mp4",
+      "bytes": 2545660,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 23.1644,
+      "lumaMax": 27.8931
+    },
+    {
+      "file": "05-jump-gold-orbit.mp4",
+      "bytes": 2540224,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 24.6387,
+      "lumaMax": 30.02
+    },
+    {
+      "file": "06-wave-emerald-dolly.mp4",
+      "bytes": 2602851,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 19.0815,
+      "lumaMax": 28.2902
+    },
+    {
+      "file": "07-yes-midnight-low-pan.mp4",
+      "bytes": 2502428,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 15.8103,
+      "lumaMax": 16.7738
+    },
+    {
+      "file": "08-no-champagne-crane.mp4",
+      "bytes": 2515673,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 22.7786,
+      "lumaMax": 26.5403
+    },
+    {
+      "file": "09-punch-gold-orbit.mp4",
+      "bytes": 2513337,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 23.7207,
+      "lumaMax": 29.2539
+    },
+    {
+      "file": "10-thumbsup-emerald-dolly.mp4",
+      "bytes": 2643912,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 16.9846,
+      "lumaMax": 24.6954
+    },
+    {
+      "file": "11-sitting-midnight-low-pan.mp4",
+      "bytes": 2479649,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 17.4406,
+      "lumaMax": 18.4482
+    },
+    {
+      "file": "12-standing-champagne-crane.mp4",
+      "bytes": 2521487,
+      "duration": "8.000000",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "codec": "h264",
+      "lumaMin": 21.8466,
+      "lumaMax": 26.4572
+    }
+  ],
+  "git_directory_bytes": 37006561,
+  "over_500_MB": false,
+  "animations": [
+    "Dance",
+    "Death",
+    "Idle",
+    "Jump",
+    "No",
+    "Punch",
+    "Running",
+    "Sitting",
+    "Standing",
+    "ThumbsUp",
+    "Walking",
+    "WalkJump",
+    "Wave",
+    "Yes"
+  ]
+}
