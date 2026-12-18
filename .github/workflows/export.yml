@@ -1,0 +1,26 @@
+name: Preserve rendered video
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/export.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for render and preserve deliverables
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh run watch 50281036154 --exit-status
+          gh run download 50281036154 -n fikr-e-akhirat-video -D video
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git pull --rebase
+          git add video/*.mp4 video/specs.json video/frame-*.jpg
+          git commit -m 'Save verified demo video and reference frames'
+          git push
