@@ -1,0 +1,66 @@
+name: Verify encoded blink frames
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/verify-encoded-blink.yml']
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: batch-02-gallery
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Decode precise open and closed MP4 frames
+        run: |
+          python3 - <<'PY'
+          import json,pathlib,subprocess,os,datetime
+          p=pathlib.Path('clips/batch-02')
+          m=json.load(open(p/'manifest.json'))
+          for row in m['clips'][-2:]:
+           f=p/row['file']
+           for label,n in [('open',20),('closed',round(row['blink']['verifiedClosedFrames'][0]*30))]:
+            out=p/(f.stem+'-encoded-'+label+'.jpg')
+            subprocess.run(['ffmpeg','-y','-v','error','-i',str(f),'-vf',"select='eq(n,"+str(n)+")'",'-frames:v','1','-q:v','2',str(out)],check=True)
+            print('DECODED',f.name,label,n,out.stat().st_size)
+          
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add clips/batch-02/*-encoded-*.jpg
+          git commit -m 'Record decoded MP4 blink verification frames' || true
+          python3 - <<'PY'
+          import json,os,datetime
+          p='clips/batch-02/manifest.json'
+          m=json.load(open(p))
+          m['git_directory_bytes']=sum(os.path.getsize(os.path.join(r,f)) for r,ds,fs in os.walk('.git') for f in fs)
+          m['over_500_MB']=m['git_directory_bytes']>500000000
+          m['size_measured_at_utc']=datetime.datetime.now(datetime.timezone.utc).isoformat()
+          m['size_measurement']='Full-history checkout after blink media and decoded-frame evidence commits; excludes this small manifest update'
+          json.dump(m,open(p,'w'),indent=2)
+          print('REPOSITORY BYTES',m['git_directory_bytes'])
+          PY
+          git add clips/batch-02/manifest.json
+          git commit -m 'Record final repository size after blink verification'
+          git pull --rebase origin main
+          git push
+          mkdir _site
+          cp index.html .nojekyll _site/
+          cp -r clips _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4
+        id: deploy
